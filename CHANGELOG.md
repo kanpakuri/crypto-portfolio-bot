@@ -2,4 +2,5 @@
 
 ## v1.0.0
 
-- Initial stable release of 
+- Initial stable release of crypto-portfolio.
+- Added 
