@@ -3,4 +3,5 @@
 ## v1.0.0
 
 - Initial stable release of crypto-portfolio.
-- Added cross-platform archives 
+- Added cross-platform archives and documentation.
+- 
