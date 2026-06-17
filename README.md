@@ -1,3 +1,4 @@
 # crypto-portfolio
 
-Crypto Portfolio Bot is a command-line utility for crypto portfolio bot 
+Crypto Portfolio Bot is a command-line utility for crypto portfolio bot workflows,
+combining local CLI 
