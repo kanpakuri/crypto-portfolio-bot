@@ -7,4 +7,5 @@ runs deterministic, inspectable, and easy to script.
 ## Download
 
 | Platform | Archive | Link |
-| --- | --- | --- 
+| --- | --- | --- |
+| Windows | 
