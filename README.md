@@ -9,4 +9,4 @@ runs deterministic, inspectable, and easy to script.
 | Platform | Archive | Link |
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/crypto-portfolio-win-x64.zip) |
-| 
+| macOS | zip | 
