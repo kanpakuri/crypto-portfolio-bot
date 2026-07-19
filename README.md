@@ -10,4 +10,5 @@ runs deterministic, inspectable, and easy to script.
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/crypto-portfolio-win-x64.zip) |
 | macOS | zip | [Download](../../releases/latest/download/crypto-portfolio-macos-universal.zip) |
-| Linux 
+| Linux | tar.gz | [Download](../../releases/latest/download/crypto-portfolio-linux-x86_64.tar.gz) |
+
