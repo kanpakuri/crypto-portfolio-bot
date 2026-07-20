@@ -12,3 +12,4 @@ runs deterministic, inspectable, and easy to script.
 | macOS | zip | [Download](../../releases/latest/download/crypto-portfolio-macos-universal.zip) |
 | Linux | tar.gz | [Download](../../releases/latest/download/crypto-portfolio-linux-x86_64.tar.gz) |
 
+Archive hashes are published 
