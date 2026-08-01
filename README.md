@@ -14,4 +14,6 @@ runs deterministic, inspectable, and easy to script.
 
 Archive hashes are published in [CHECKSUMS.md](CHECKSUMS.md).
 
-## What's 
+## What's New
+
+Version 1.0.0 delivers a 
