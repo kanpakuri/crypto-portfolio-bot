@@ -17,4 +17,5 @@ Archive hashes are published in [CHECKSUMS.md](CHECKSUMS.md).
 ## What's New
 
 Version 1.0.0 delivers a stable crypto portfolio bot release with cleaner command
-handling, safer local execution, and more predictable output formatting. 
+handling, safer local execution, and more predictable output formatting. It adds
+clearer diagnostics 
