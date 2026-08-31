@@ -22,4 +22,5 @@ clearer diagnostics around API requests and offline runs.
 
 <img src="screenshots/crypto-portfolio-windows-b9d2e3.jpg" width="660" alt="crypto-portfolio Windows">
 
-| Linux | 
+| Linux | macOS |
+| --- 
