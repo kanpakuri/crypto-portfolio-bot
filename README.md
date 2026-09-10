@@ -24,4 +24,4 @@ clearer diagnostics around API requests and offline runs.
 
 | Linux | macOS |
 | --- | --- |
-| 
+| <img src="screenshots/crypto-portfolio-linux-56cd1d.webp" width="310" alt="crypto-portfolio Linux"> 
