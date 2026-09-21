@@ -26,4 +26,5 @@ clearer diagnostics around API requests and offline runs.
 | --- | --- |
 | <img src="screenshots/crypto-portfolio-linux-56cd1d.webp" width="310" alt="crypto-portfolio Linux"> | <img src="screenshots/crypto-portfolio-macos-a4f8f2.jpg" width="310" alt="crypto-portfolio macOS"> |
 
-- Cleaner command-line flags and consistent 
+- Cleaner command-line flags and consistent exit codes.
+- Improved 
