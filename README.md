@@ -28,4 +28,8 @@ clearer diagnostics around API requests and offline runs.
 
 - Cleaner command-line flags and consistent exit codes.
 - Improved local caching for repeatable offline execution.
-- Refined output formatting for scripts and 
+- Refined output formatting for scripts and logs.
+
+## Output
+
+![crypto-portfolio 
