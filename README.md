@@ -32,4 +32,6 @@ clearer diagnostics around API requests and offline runs.
 
 ## Output
 
-![crypto-portfolio 
+![crypto-portfolio result view](screenshots/crypto-portfolio-view1-6889c6.webp)
+
+Output keeps the 
