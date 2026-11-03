@@ -34,4 +34,5 @@ clearer diagnostics around API requests and offline runs.
 
 ![crypto-portfolio result view](screenshots/crypto-portfolio-view1-6889c6.webp)
 
-Output keeps the summary and detailed records separate so operators can 
+Output keeps the summary and detailed records separate so operators can scan results
+quickly. Structured files 
