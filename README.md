@@ -39,4 +39,4 @@ quickly. Structured files remain easy to parse while the console view stays read
 
 ## Changelog
 
-Release 
+Release notes for v1.0.0 are 
