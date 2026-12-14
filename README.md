@@ -40,4 +40,7 @@ quickly. Structured files remain easy to parse while the console view stays read
 ## Changelog
 
 Release notes for v1.0.0 are recorded in [CHANGELOG.md](CHANGELOG.md). Package hashes
-and verification details live 
+and verification details live in [CHECKSUMS.md](CHECKSUMS.md).
+
+## License
+
