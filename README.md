@@ -44,3 +44,4 @@ and verification details live in [CHECKSUMS.md](CHECKSUMS.md).
 
 ## License
 
+Released under the MIT License. 
